@@ -2,7 +2,7 @@
 
 A tModLoader add-on for [TerraTCG](https://github.com/westphallm1/TerraTCG), expanding its card collection with Yu-Gi-Oh!-inspired cards, card packs, structure decks, Fusion and Xyz monsters, and additional card mechanics.
 
-> \*\*For players:\*\* This is the source-code repository. For the full mod description, screenshots, release information, and player-facing instructions, visit the \[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3853736920).
+> \*\*For players:\*\* This is the source-code repository. For the full mod description, screenshots, release information, and player-facing instructions, visit the [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3853736920).
 
 ## What this add-on contains
 
