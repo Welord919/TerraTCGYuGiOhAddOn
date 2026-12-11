@@ -1,0 +1,6 @@
+displayName = TerraTCG: Yu-Gi-Oh! Add-On
+author = NaturiumMod
+version = 1.0.0
+modReferences = TerraTCG
+weakReferences = NaturiumMod
+sortAfter = TerraTCG, NaturiumMod

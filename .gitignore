@@ -1,0 +1,32 @@
+# Visual Studio / IDE files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET / tModLoader build output
+**/bin/
+**/obj/
+*.dll
+*.pdb
+*.tmod
+*.cache
+
+# Logs and temporary files
+*.log
+Logs/
+tModLoader-Logs/
+CrashLogs/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary editor / backup files
+*~
+*.bak
+*.tmp

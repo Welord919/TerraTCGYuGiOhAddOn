@@ -1,0 +1,37 @@
+[h1] TerraTCG Yu-Gi-Oh Add-On [/h1]
+
+TerraTCG Yu-Gi-Oh Add-On is an expansion for TerraTCG that adds new Yu-Gi-Oh!-inspired cards, card packs, archetypes, Fusion and Xyz monsters, and additional deck-building options. The add-on brings several classic Yu-Gi-Oh! cards and custom cards into Terraria, with a focus on expanding the card collection and introducing new ways to build and play decks, with over 70 new cards!
+
+Legend of Blue-Eyes White Dragon pack, featuring cards and spells from the original Legend of Blue-Eyes White Dragon set, alongside additional custom cards and a small chance the get glossy cards. You get this by crafting 1 Forest Pack with 1 Cavern Pack.
+
+Rise of Gaia pack, focused on Gaia the Fierce Knight, dragons, warriors, and the Super Quant theme with the same chance to get Glossy cards. You get this by crafting 1 LoB pack with a Demonite/Crimtane bar.
+
+A Final Naturium Card Pack which provides a way to collect the add-on's cards, but this is more of a Bonus/End Game item that you normally wouldn't get through playing.
+
+2 Structure Decks with preselected cards and themes, including the Deck Draw structure deck, which focuses on draw effects and Normal Fusion Structure Deck that gives you many no-effect cards that uses Polymerization to Fusion Summon different creatures. The Normal Fusion one is where you would start palying with Yu-Gi-Oh! cards because the crafting recipe of the Structure is relatively cheap with only a book and 20 Wood. The Deck Draw is the same but with Hellstone Bars.
+
+More on the Fusion Book, this icon at the bottom left of the duel board allows players to view 3 tabs including Fusion/Xyzs/Keywords. The fusion tab allows you to check eligible monsters needed for fusion summons and manage which Fusion monsters can be summoned with a priority check system. The Xyz tab is very much like the Fusion tab in many respects. They Keywords tab goes into mechanics or card effects that would not fit onto the cards themselves.
+
+Glossy card collecting, allowing players to find rarer versions of cards when opening packs. This leads into some Crossmod content (Besides TerraTCG obviously) with Naturium Mod. This includes Card Tokens that you can combine a certian ammount based on the card's rarity to make a token, which then will allow you to add it to your collection. PSA Polish can also be combined with card tokens to create Glossy versions of cards that is Crossmod with Naturium so you can get it manually (for the cards that have tokens) instead of needed to always pull from packs.
+
+
+[h2] Planned [/h2]
+
+More custom cards/archetypes, structure decks, and card packs.
+
+Additional Fusion and Xyz monsters and their associated support cards.
+
+Further cross-mod compatibility and additional Naturium-related cards.
+
+Additional card effects, interactions, and improvements to the card system.
+
+[h3] Author Notes [/h3]
+
+I have always liked Yu-Gi-Oh! and wanted to bring more of its cards, archetypes, and mechanics into Terraria. This add-on is meant to expand upon TerraTCG by introducing more cards and additional ways to build decks, collect cards, and experiment with different strategies.
+
+I hope you enjoy the add-on! If you have any suggestions, feel free to leave them in the comments.
+
+This is still a work in progress, so some card effects, balancing, textures, and interactions may change with future updates. Please report any bugs or unexpected card interactions so they can be fixed.
+
+[quote=TerraTCG Yu-Gi-Oh! Add-On]
+Developed By Welord[/quote]

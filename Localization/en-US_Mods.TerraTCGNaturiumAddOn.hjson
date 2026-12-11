@@ -1,0 +1,233 @@
+Items: {
+	NaturiumCardPackItem: {
+		Tooltip: Endgame pack. Grants one copy of every collectible card in the add-on, including cards reserved for structure decks. Excludes Fusion and Xyz test cards.
+		DisplayName: Naturium Card Pack
+	}
+
+	LegendOfBlueEyesWhiteDragonPack: {
+		DisplayName: Legend of Blue Eyes White Dragon Pack
+		Tooltip: Early-game pack. Opens 3 random cards from the Legend of Blue Eyes White Dragon pool.
+	}
+
+	RiseOfGaiaPack: {
+		DisplayName: Rise of Gaia Pack
+		Tooltip: Later pre-Hardmode pack. Opens 3 random Dragon, Warrior, Gaia, and Super Quant cards.
+	}
+
+	NormalFusionStructureDeckItem: {
+		DisplayName: Normal Fusion Structure Deck
+		Tooltip: Use to add the 20-card Normal Fusion list to an empty TerraTCG deck slot.
+	}
+
+	DeckDrawStructureDeckItem: {
+		DisplayName: Deck Draw Structure Deck
+		Tooltip: Use to add the 20-card Deck Draw list to an empty TerraTCG deck slot.
+	}
+
+	BlueEyesWhiteDragonTokenItem: {
+		DisplayName: Blue-Eyes White Dragon Token
+		Tooltip: Left-click or right-click to add one Blue-Eyes White Dragon to your TerraTCG collection. Crafted from 5 Naturium Ultra Rare Blue-Eyes White Dragon cards.
+	}
+
+	DarkMagicianTokenItem: {
+		DisplayName: Dark Magician Token
+		Tooltip: Left-click or right-click to add one Dark Magician to your TerraTCG collection. Crafted from 5 Naturium Ultra Rare Dark Magician cards.
+	}
+
+	RedEyesBlackDragonTokenItem: {
+		DisplayName: Red-Eyes Black Dragon Token
+		Tooltip: Left-click or right-click to add one Red-Eyes Black Dragon to your TerraTCG collection. Crafted from 5 Naturium Ultra Rare Red-Eyes Black Dragon cards.
+	}
+
+	PotOfGreedTokenItem: {
+		DisplayName: Pot of Greed Token
+		Tooltip: Left-click or right-click to add one Pot of Greed to your TerraTCG collection. Crafted from 8 Naturium Super Short Print Pot of Greed cards.
+	}
+
+	MonsterRebornTokenItem: {
+		DisplayName: Monster Reborn Token
+		Tooltip: Left-click or right-click to add one Monster Reborn to your TerraTCG collection. Crafted from 8 Naturium Super Short Print Monster Reborn cards.
+	}
+
+	TriHornedDragonTokenItem: {
+		DisplayName: Tri-Horned Dragon Token
+		Tooltip: Left-click or right-click to add one Tri-Horned Dragon to your TerraTCG collection. Crafted from 10 Naturium Super Rare Tri-Horned Dragon cards.
+	}
+
+	GaiaTheFierceKnightTokenItem: {
+		DisplayName: Gaia the Fierce Knight Token
+		Tooltip: Left-click or right-click to add one Gaia the Fierce Knight to your TerraTCG collection. Crafted from 10 Naturium Super Rare Gaia cards.
+	}
+
+	CurseOfDragonTokenItem: {
+		DisplayName: Curse of Dragon Token
+		Tooltip: Left-click or right-click to add one Curse of Dragon to your TerraTCG collection. Crafted from 25 Naturium Rare Curse of Dragon cards.
+	}
+
+	MasakiTokenItem: {
+		DisplayName: Masaki Token
+		Tooltip: Left-click or right-click to add one Masaki the Legendary Swordsman to your TerraTCG collection. Crafted from 25 Naturium Rare Masaki cards.
+	}
+
+	SkullServantTokenItem: {
+		DisplayName: Skull Servant Token
+		Tooltip: Left-click or right-click to add one Skull Servant to your TerraTCG collection. Crafted from 25 Naturium Rare Skull Servant cards.
+	}
+
+	PetitDragonTokenItem: {
+		DisplayName: Petit Dragon Token
+		Tooltip: Left-click or right-click to add one Petit Dragon to your TerraTCG collection. Crafted from 20 Naturium Short Print Petite Dragon cards.
+	}
+
+	PolymerizationTokenItem: {
+		DisplayName: Polymerization Token
+		Tooltip: Left-click or right-click to add one Polymerization to your TerraTCG collection. Crafted from 20 Naturium Short Print Polymerization cards.
+	}
+
+	CelticGuardianTokenItem: {
+		DisplayName: Celtic Guardian Token
+		Tooltip: Left-click or right-click to add one Celtic Guardian to your TerraTCG collection. Crafted from 40 Naturium Common Celtic Guardian cards.
+	}
+
+	AquaMadorTokenItem: {
+		DisplayName: Aqua Madoor Token
+		Tooltip: Left-click or right-click to add one Aqua Madoor to your TerraTCG collection. Crafted from 40 Naturium Common Aqua Madoor cards.
+	}
+
+	FiregrassTokenItem: {
+		DisplayName: Firegrass Token
+		Tooltip: Left-click or right-click to add one Firegrass to your TerraTCG collection. Crafted from 40 Naturium Common Firegrass cards.
+	}
+
+	FlameManipulatorTokenItem: {
+		DisplayName: Flame Manipulator Token
+		Tooltip: Left-click or right-click to add one Flame Manipulator to your TerraTCG collection. Crafted from 40 Naturium Common Flame Manipulator cards.
+	}
+
+	DissolverockTokenItem: {
+		DisplayName: Dissolverock Token
+		Tooltip: Left-click or right-click to add one Dissolverock to your TerraTCG collection. Crafted from 40 Naturium Common Dissolverock cards.
+	}
+
+	SilverFangTokenItem: {
+		DisplayName: Silver Fang Token
+		Tooltip: Left-click or right-click to add one Silver Fang to your TerraTCG collection. Crafted from 40 Naturium Common Silver Fang cards.
+	}
+
+	GiantSoldierTokenItem: {
+		DisplayName: Giant Soldier of Stone Token
+		Tooltip: Left-click or right-click to add one Giant Soldier of Stone to your TerraTCG collection. Crafted from 40 Naturium Common Giant Soldier cards.
+	}
+
+	BlueEyesUltimateDragonUnlockTokenItem: {
+		DisplayName: Blue-Eyes Ultimate Dragon Unlock Token
+		Tooltip: Right-click to unlock the add-on Blue-Eyes Ultimate Dragon Fusion. Crafted from 5 Naturium Ultra Rare BE Ultimate Dragon cards.
+	}
+
+	// PSA Polish + matching card token creates these glossy upgrade tokens.
+	BlueEyesWhiteDragonGlossyTokenItem: {
+		DisplayName: Blue-Eyes White Dragon Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Blue-Eyes White Dragon to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	DarkMagicianGlossyTokenItem: {
+		DisplayName: Dark Magician Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Dark Magician to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	RedEyesBlackDragonGlossyTokenItem: {
+		DisplayName: Red-Eyes Black Dragon Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Red-Eyes Black Dragon to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	PotOfGreedGlossyTokenItem: {
+		DisplayName: Pot of Greed Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Pot of Greed to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	MonsterRebornGlossyTokenItem: {
+		DisplayName: Monster Reborn Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Monster Reborn to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	TriHornedDragonGlossyTokenItem: {
+		DisplayName: Tri-Horned Dragon Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Tri-Horned Dragon to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	GaiaTheFierceKnightGlossyTokenItem: {
+		DisplayName: Gaia the Fierce Knight Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Gaia the Fierce Knight to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	CurseOfDragonGlossyTokenItem: {
+		DisplayName: Curse of Dragon Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Curse of Dragon to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	MasakiGlossyTokenItem: {
+		DisplayName: Masaki the Legendary Swordsman Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Masaki the Legendary Swordsman to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	SkullServantGlossyTokenItem: {
+		DisplayName: Skull Servant Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Skull Servant to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	PetitDragonGlossyTokenItem: {
+		DisplayName: Petit Dragon Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Petit Dragon to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	PolymerizationGlossyTokenItem: {
+		DisplayName: Polymerization Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Polymerization to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	CelticGuardianGlossyTokenItem: {
+		DisplayName: Celtic Guardian Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Celtic Guardian to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	AquaMadorGlossyTokenItem: {
+		DisplayName: Aqua Madoor Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Aqua Madoor to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	FiregrassGlossyTokenItem: {
+		DisplayName: Firegrass Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Firegrass to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	FlameManipulatorGlossyTokenItem: {
+		DisplayName: Flame Manipulator Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Flame Manipulator to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	DissolverockGlossyTokenItem: {
+		DisplayName: Dissolverock Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Dissolverock to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	SilverFangGlossyTokenItem: {
+		DisplayName: Silver Fang Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Silver Fang to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+
+	GiantSoldierGlossyTokenItem: {
+		DisplayName: Giant Soldier of Stone Glossy Token
+		Tooltip: Left-click or right-click to add a glossy Giant Soldier of Stone to your TerraTCG collection. Crafted with 1 PSA Polish and its matching card token.
+	}
+}
+
+Cards: {
+	LordGaiaAuthoritySummary: {
+		Modifier.Description:
+			'''
+			Gaia's Authority
+			While your opponent controls a creature with more Attack than this card, this card gains +2 Attack.
+			'''
+		Name: Lord Gaia
+	}
+}

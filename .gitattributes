@@ -1,0 +1,22 @@
+# Normalize text files across operating systems.
+* text=auto
+*.cs text eol=lf
+*.csproj text eol=lf
+*.slnx text eol=lf
+*.json text eol=lf
+*.hjson text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Keep artwork and other binary assets out of text diffs.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.xnb binary
+*.tmod binary
+*.dll binary
